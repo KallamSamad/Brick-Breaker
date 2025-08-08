@@ -2,15 +2,28 @@
 A classic 80's game made using pygame
 
 ## Project Overview
--This is the first game I've ever made with Pygame. 
+This is the first game I've ever made with Pygame. 
 
--When the code is executed a display is outputted with a "START NEW GAME" window and the game waits for the end user to press space to start the game
-- Then a rectangular paddle is used to collide a sprite to hit the "bricks" whilst the score is updated after every collision with the bricks
-- Whilst this happens the time taken is outputted
-- For each collision there is a sound effect for a more streamlined gameplay experience
-- Whilst the game is running music is played
+## Images
+
+# Start
+<img width="498" height="545" alt="image" src="https://github.com/user-attachments/assets/62aa53e3-9c7e-45f7-8774-6e118bac1c08" />
+
+# In Game
+<img width="507" height="510" alt="image" src="https://github.com/user-attachments/assets/2cedd04d-944d-4e32-a0c6-5575662ab359" />
+
+# Game Over
+<img width="513" height="535" alt="image" src="https://github.com/user-attachments/assets/312ee58e-51b6-4482-94d5-5e755c69a10a" />
+
+
+
+When the code is executed a display is outputted with a "START NEW GAME" window and the game waits for the end user to press space to start the game
+Then a rectangular paddle is used to collide a sprite to hit the "bricks" whilst the score is updated after every collision with the bricks
+Whilst this happens the time taken is outputted
+For each collision there is a sound effect for a more streamlined gameplay experience
+hilst the game is running music is played
   
-##Project Pros:
+## Project Pros:
 -Interactive Gameplay: The user can control a paddle to interact with the ball and break bricks.
 
 -Sound Effects: Incorporates sound effects for collisions and background music to enhance the gaming experience.
@@ -19,7 +32,7 @@ A classic 80's game made using pygame
 
 -Game Mechanics: Features dynamic ball reflection and different colors for the bricks to add variety to the visual appeal.
 
-##Project Cons:
+## Project Cons:
 -Limited Difficulty Scaling: The game could benefit from increasing difficulty levels as the player progresses (e.g., faster ball speed or more complex brick layouts).
 
 -Minimalistic UI: The game could have additional menus for settings or difficulty selection.
@@ -30,7 +43,7 @@ A classic 80's game made using pygame
 
 - Score is not outputted after every game
 
-##Features:
+## Features:
 Paddle Movement: The player moves a paddle left or right to keep the ball in play.
 
 Brick Destruction: Bricks are destroyed when the ball collides with them.
@@ -41,7 +54,7 @@ Score and Time Tracking: Displays the score and the time played during the game.
 
 Collision Detection: The game uses Axis-Aligned Bounding Box (AABB) for detecting collisions between the ball and bricks or the paddle.
 
-##How it works:
+## How it works:
 - The relevant modules are imported: 
 - To draw a shape there is a fucntion called "draw_rectangle" with parameters for its dimensions, including the pygame.Surface object and it is needed to render the shapes such as the blocks
 -The ball, brick and paddle are defined as classes with multiple functions. Each have attributes for their particular functions. For example, the "Player()" class a consrtructor, with parameters
@@ -62,14 +75,14 @@ for its dimensions which uses the "draw_rectangle" function to draw the paddle. 
 -   The game uses a loop to repeatedly update and render the screen until the game is over or the user quits.
 
 
-Technologies Used:
+## Technologies Used:
 Python: The programming language used to develop the game.
 
 Pygame: A set of Python modules designed for creating video games. It handles graphics, sound, and input.
 
 Sound: The game uses pygame.mixer to handle sound effects and background music.
 
-How to Use:
+## How to Use/Install:
 Install Pygame:
 Run pip install pygame to install the necessary dependencies.
 
